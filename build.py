@@ -42,8 +42,8 @@ CONFIG = {
     # Gesetzt: „Termin direkt buchen"-Buttons erscheinen zusätzlich zum Formular.
     "BOOKING_URL": "",
     # Geschäftliche Telefonnummer, wie sie angezeigt werden soll (z. B. "02296 123456") und als Link ("+492296123456")
-    "PHONE": "",
-    "PHONE_LINK": "",
+    "PHONE": "0151 62631840",
+    "PHONE_LINK": "+4915162631840",
     # WhatsApp-Business-Nummer international ohne + und Leerzeichen (z. B. "4915112345678")
     "WHATSAPP": "",
     # Instagram-Profil-URL
@@ -83,7 +83,7 @@ PAGES = [
     ("methoden", "Methoden", "Methoden: NLP, Neuro-Resonanz, Hypnose · Timo Winheller",
      "Wie Mental Coaching mit NLP, Neuro-Resonanz und Hypnose funktioniert: Blockaden lösen, Glaubenssätze umbauen, Zustände steuern, verständlich erklärt, ohne Heilversprechen."),
     ("techniken", None, "Techniken & Beispiele: Ankern, Swish, Reframing · Timo Winheller",
-     "Ankern, Kreis der Exzellenz, Swish, Reframing, Disney-Strategie, Zeitlinie: NLP-Techniken aus der Practitioner-Ausbildung, mit Alltagsbeispielen erklärt. 150 € pro Sitzung, online oder in Reichshof."),
+     "Ankern, Kreis der Exzellenz, Swish, Kino-Technik, Reframing, Disney-Strategie, Zeitlinie: NLP-Techniken aus der Practitioner-Ausbildung, mit Alltagsbeispielen erklärt. 150 € pro Sitzung, online oder in Reichshof."),
     ("faq", "FAQ", "Fragen & Antworten · Mental Coaching Timo Winheller",
      "Kosten, Ablauf, online oder vor Ort, Termine, Wirkung, Abgrenzung zur Therapie, die häufigsten Fragen zum Mental Coaching bei Timo Winheller, ehrlich beantwortet."),
     ("kontakt", "Kontakt", "Kostenloses Erstgespräch anfragen · Timo Winheller",

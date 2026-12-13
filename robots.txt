@@ -1,5 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
 Disallow: /danke.html
 
 Sitemap: https://timowinheller.de/sitemap.xml
