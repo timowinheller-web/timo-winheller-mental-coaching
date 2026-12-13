@@ -30,8 +30,8 @@ NODE = "/opt/homebrew/bin/node" if os.path.exists("/opt/homebrew/bin/node") else
 # ---------------------------------------------------------------------------------------------
 CONFIG = {
     # Qualifikation: muss zum Launch-Tag exakt den vorliegenden Zertifikaten entsprechen.
-    "QUALI": "Neuro-Resonanz-Practitioner (Denys Scharnweber Akademie), Master-Ausbildung läuft, Abschluss April 2027",
-    "QUALI_KURZ": "Neuro-Resonanz-Practitioner, Master in Ausbildung",
+    "QUALI": "Zertifizierter Neuro-Resonanz® Practitioner (Denys Scharnweber Akademie, 80 Stunden, November 2026), Master-Ausbildung läuft, Abschluss April 2027",
+    "QUALI_KURZ": "Zertifizierter Neuro-Resonanz® Practitioner",
     # Porträt: Dateiname in img/ (z. B. "portrait.jpg"). Leer = Porträt-Block wird nicht angezeigt.
     "PORTRAIT": "",
     # Wendepunkt-Story für „Über mich" (2 bis 3 Sätze). Leer = Absatz wird nicht angezeigt.
@@ -82,6 +82,8 @@ PAGES = [
      "150 € pro Sitzung (60 Min), keine Pakete, kostenloses Erstgespräch (20 Min). Transparent, ohne Mindestlaufzeit. Online oder in Reichshof."),
     ("methoden", "Methoden", "Methoden: NLP, Neuro-Resonanz, Hypnose · Timo Winheller",
      "Wie Mental Coaching mit NLP, Neuro-Resonanz und Hypnose funktioniert: Blockaden lösen, Glaubenssätze umbauen, Zustände steuern, verständlich erklärt, ohne Heilversprechen."),
+    ("techniken", None, "Techniken & Beispiele: Ankern, Swish, Reframing · Timo Winheller",
+     "Ankern, Kreis der Exzellenz, Swish, Reframing, Disney-Strategie, Zeitlinie: NLP-Techniken aus der Practitioner-Ausbildung, mit Alltagsbeispielen erklärt. 150 € pro Sitzung, online oder in Reichshof."),
     ("faq", "FAQ", "Fragen & Antworten · Mental Coaching Timo Winheller",
      "Kosten, Ablauf, online oder vor Ort, Termine, Wirkung, Abgrenzung zur Therapie, die häufigsten Fragen zum Mental Coaching bei Timo Winheller, ehrlich beantwortet."),
     ("kontakt", "Kontakt", "Kostenloses Erstgespräch anfragen · Timo Winheller",
@@ -307,7 +309,7 @@ def footer(slug):
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">{brand_full(290)}<p>Mental Coaching für Menschen, die unter Druck liefern müssen. Reichshof (Oberberg) und bundesweit online.</p><a class="btn btn--sm btn--secondary" href="kontakt.html">Kostenloses Erstgespräch</a></div>
-      <div class="footer__col"><span class="footer__title">Seiten</span><a href="index.html">Start</a><a href="ueber-mich.html">Über mich</a><a href="angebot.html">Angebot &amp; Preise</a><a href="methoden.html">Methoden</a><a href="faq.html">Fragen &amp; Antworten</a></div>
+      <div class="footer__col"><span class="footer__title">Seiten</span><a href="index.html">Start</a><a href="ueber-mich.html">Über mich</a><a href="angebot.html">Angebot &amp; Preise</a><a href="methoden.html">Methoden</a><a href="techniken.html">Techniken &amp; Beispiele</a><a href="faq.html">Fragen &amp; Antworten</a></div>
       <div class="footer__col"><span class="footer__title">Werkzeuge</span><a href="check.html">Mentale-Stärke-Check</a><a href="reset.html">Der 3-Minuten-Reset</a><a href="fallbeispiele.html">Fallbeispiele</a><a href="mentalcoaching-oberberg.html">Coaching in Oberberg &amp; Köln</a>{insta}</div>
       <div class="footer__col"><span class="footer__title">Kontakt</span><a href="mailto:{EMAIL}">{EMAIL}</a>{phone}{wa}<span>Reichshof, Oberbergischer Kreis</span><span>Termine abends und am Wochenende</span></div>
     </div>
@@ -400,7 +402,7 @@ def sitemap():
         if slug in NOT_IN_SITEMAP:
             continue
         loc = BASE_URL + ("" if slug == "index" else slug + ".html")
-        prio = "1.0" if slug == "index" else ("0.8" if slug in {"angebot", "kontakt", "ueber-mich", "methoden", "check", "mentalcoaching-oberberg"} else "0.5")
+        prio = "1.0" if slug == "index" else ("0.8" if slug in {"angebot", "kontakt", "ueber-mich", "methoden", "techniken", "check", "mentalcoaching-oberberg"} else "0.5")
         urls.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority></url>")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     (ROOT / "robots.txt").write_text(f"User-agent: *\n{'Disallow: /' if PASSWORD else 'Allow: /'}\nDisallow: /danke.html\n\nSitemap: {BASE_URL}sitemap.xml\n")

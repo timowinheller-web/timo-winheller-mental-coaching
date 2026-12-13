@@ -1446,3 +1446,21 @@ h1.sh__title{max-width:20ch}
 [data-theme="dark"] .hero__glow span:nth-child(1),[data-theme="dark"] .section--navy::before,[data-theme="dark"] .section--alt::after{background:none!important}
 [data-theme="dark"] .pricestrip__main{background:#26262C;box-shadow:none}
 [data-theme="dark"] .bg-lines{color:rgba(255,255,255,.04)}
+
+/* Techniken & Beispiele (techniken.html) + Zertifikat */
+.tech{align-items:start}
+.tech__card{display:flex;flex-direction:column;gap:12px}
+.tech__card h3{margin:0}
+.tech__card p{margin:0;color:var(--fg-2);line-height:1.6}
+.tech__ex{background:var(--mist);border-radius:12px;padding:14px 16px;font-size:var(--size-small);line-height:1.6;color:var(--fg-2)}
+.tech__ex strong{color:var(--fg)}
+.tech__how{border-top:1px solid var(--line);padding-top:10px}
+.tech__how summary{cursor:pointer;font-weight:600;color:var(--fg);list-style:none;display:flex;align-items:center;gap:8px}
+.tech__how summary::-webkit-details-marker{display:none}
+.tech__how summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--line-2);font-size:14px;transition:transform .2s}
+.tech__how[open] summary::before{transform:rotate(45deg)}
+.tech__how ol,.tech__list{margin:10px 0 0;padding-left:1.3em;font-size:var(--size-small);line-height:1.6;color:var(--fg-2)}
+.tech__how ol li+li,.tech__list li+li{margin-top:4px}
+.tech__how p{margin-top:10px;font-size:var(--size-small)}
+.cert{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.cert img{display:block;width:100%;height:auto}
