@@ -33,7 +33,7 @@ CONFIG = {
     "QUALI": "Zertifizierter Neuro-Resonanz® Practitioner (Denys Scharnweber Akademie, 80 Stunden, November 2026), Master-Ausbildung läuft, Abschluss April 2027",
     "QUALI_KURZ": "Zertifizierter Neuro-Resonanz® Practitioner",
     # Porträt: Dateiname in img/ (z. B. "portrait.jpg"). Leer = Porträt-Block wird nicht angezeigt.
-    "PORTRAIT": "",
+    "PORTRAIT": "portrait.webp",
     # Wendepunkt-Story für „Über mich" (2 bis 3 Sätze). Leer = Absatz wird nicht angezeigt.
     "WENDEPUNKT": "",
     # Videodienst für Online-Sitzungen (z. B. "Zoom" oder "Google Meet"). Leer = FAQ nennt keinen Dienst.

@@ -109,7 +109,7 @@
 
 <section class="section section--alt" id="ueber-mich">
   <div class="wrap about">
-    {{if:PORTRAIT}}<div class="about__portrait"><img src="img/{{PORTRAIT}}" alt="Timo Winheller" width="800" height="1000" loading="lazy"></div>{{endif}}{{ifnot:PORTRAIT}}<blockquote class="about__quote"><p>Ich sage dir, was ich sehe, auch wenn es unbequem ist.</p><footer>Timo Winheller</footer></blockquote>{{endif}}
+    {{if:PORTRAIT}}<div class="about__portrait"><img src="img/{{PORTRAIT}}" srcset="img/portrait-480.webp 480w, img/{{PORTRAIT}} 800w" sizes="(max-width: 960px) 420px, 40vw" alt="Timo Winheller, Mental Coach, im dunkelblauen T-Shirt vor dunklem Hintergrund" width="800" height="1000" loading="lazy"></div>{{endif}}{{ifnot:PORTRAIT}}<blockquote class="about__quote"><p>Ich sage dir, was ich sehe, auch wenn es unbequem ist.</p><footer>Timo Winheller</footer></blockquote>{{endif}}
     <div>
       <div class="sh">
         <span class="eyebrow">Über Timo</span>
@@ -123,7 +123,7 @@
         <span class="badge badge--neutral">Investor</span>
       </div>
       <p class="mt-4 muted measure">{{if:PORTRAIT}}Ich sage dir, was ich sehe, auch wenn es unbequem ist. Und wenn{{endif}}{{ifnot:PORTRAIT}}Wenn{{endif}} Coaching nicht das Richtige für dich ist, sage ich dir auch das.</p>
-      <p class="mt-4"><a class="link" href="ueber-mich.html">Mehr über mich und meinen Weg</a></p>
+      <p class="mt-4"><a class="link" href="ueber-mich.html">Mehr über mich und meinen Weg</a> · <a class="link" href="ueber-mich.html#zertifikat">Zertifikat ansehen</a></p>
     </div>
   </div>
 </section>
